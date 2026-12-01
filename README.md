@@ -5,6 +5,12 @@ An interactive CSS animation playground that allows users
 to explore, customize, and generate reusable CSS animations
 with real-time previews.
 
+## Live Demo
+
+Explore MotionLab directly in your browser:
+
+[Launch MotionLab](https://aymane-hub5.github.io/MotionLab/)
+
 ## About the Project
 
 MotionLab is a frontend web application built using HTML,
