@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MotionLab | CSS Animation Playground</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>MotionLab</h1>
+        <p>Interactive CSS Animation Playground</p>
+    </header>
+
+    <main>
+
+        <section class="intro">
+            <h2>Bring your designs to life.</h2>
+            <p>Explore, customize and create CSS animations.</p>
+        </section>
+
+        
+<!-- Animation Controls -->
+<section class="animation-controls">
+
+    <h2>Animation Controls</h2>
+
+    <div class="control-buttons">
+
+        <button id="playBtn" type="button">
+            Play All
+        </button>
+
+        <button id="pauseBtn" type="button">
+            Pause All
+        </button>
+
+        <button id="resetBtn" type="button">
+            Reset
+        </button>
+
+    </div>
+
+    <div class="speed-control">
+
+        <label for="duration">
+            Animation Duration:
+            <span id="durationValue">2.0s</span>
+        </label>
+
+        <input
+            type="range"
+            id="duration"
+            min="0.5"
+            max="5"
+            step="0.1"
+            value="2"
+        >
+
+        <div class="speed-labels">
+            <span>Fast</span>
+            <span>Slow</span>
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- Animation Gallery -->
+        <section class="animation-gallery">
+
+            <h2>Animation Gallery</h2>
+
+            <div class="animation-grid">
+
+                <!-- Bounce -->
+                <article class="animation-card">
+                    <div class="preview">
+                        <div class="shape bounce"></div>
+                    </div>
+                    <h3>Bounce</h3>
+                    <p>Vertical movement</p>
+                </article>
+
+                <!-- Rotate -->
+                <article class="animation-card">
+                    <div class="preview">
+                        <div class="shape rotate"></div>
+                    </div>
+                    <h3>Rotate</h3>
+                    <p>360-degree rotation</p>
+                </article>
+
+                <!-- Pulse -->
+                <article class="animation-card">
+                    <div class="preview">
+                        <div class="shape pulse"></div>
+                    </div>
+                    <h3>Pulse</h3>
+                    <p>Scale animation</p>
+                </article>
+
+                <!-- Slide -->
+                <article class="animation-card">
+                    <div class="preview">
+                        <div class="shape slide"></div>
+                    </div>
+                    <h3>Slide</h3>
+                    <p>Horizontal movement</p>
+                </article>
+
+                <!-- Fade -->
+                <article class="animation-card">
+                    <div class="preview">
+                        <div class="shape fade"></div>
+                    </div>
+                    <h3>Fade</h3>
+                    <p>Opacity animation</p>
+                </article>
+
+                <!-- Shake -->
+                <article class="animation-card">
+                    <div class="preview">
+                        <div class="shape shake"></div>
+                    </div>
+                    <h3>Shake</h3>
+                    <p>Vibration effect</p>
+                </article>
+
+            </div>
+
+        </section>
+
+    
+<!-- CSS Code Generator -->
+<section class="code-generator">
+
+    <h2>CSS Code Generator</h2>
+
+    <p>Choose an animation and copy the generated CSS.</p>
+
+    <div class="generator-options">
+
+        <label for="animationSelect">
+            Select Animation
+        </label>
+
+        <select id="animationSelect">
+            <option value="bounce">Bounce</option>
+            <option value="rotate">Rotate</option>
+            <option value="pulse">Pulse</option>
+            <option value="slide">Slide</option>
+            <option value="fade">Fade</option>
+            <option value="shake">Shake</option>
+        </select>
+
+    </div>
+
+
+<!-- Animation customization -->
+<div class="customization-options">
+
+    <div class="customization-field">
+        <label for="colorPicker">Shape Color</label>
+        <input type="color" id="colorPicker" value="#818cf8">
+    </div>
+
+    <div class="customization-field">
+        <label for="shapeSelect">Shape</label>
+
+        <select id="shapeSelect">
+            <option value="12px">Rounded Square</option>
+            <option value="50%">Circle</option>
+            <option value="0px">Square</option>
+        </select>
+    </div>
+
+    <div class="customization-field">
+        <label for="timingSelect">Timing Function</label>
+
+        <select id="timingSelect">
+            <option value="ease-in-out">Ease In Out</option>
+            <option value="linear">Linear</option>
+            <option value="ease">Ease</option>
+            <option value="ease-in">Ease In</option>
+            <option value="ease-out">Ease Out</option>
+        </select>
+    </div>
+
+</div>
+
+<!-- Image upload -->
+<div class="image-upload">
+
+    <label for="imageUpload">Upload Your Image</label>
+
+    <input
+        type="file"
+        id="imageUpload"
+        accept="image/*"
+    >
+
+    <button id="removeImageBtn" type="button">
+        Remove Image
+    </button>
+
+    <p id="imageMessage" role="status">
+        Upload an image to apply your animation.
+    </p>
+
+</div>
+
+    <div class="generator-preview preview">
+        <div id="selectedShape" class="shape bounce"></div>
+    </div>
+
+    <div class="code-container">
+
+        <div class="code-header">
+            <span>CSS</span>
+
+            <button id="copyBtn" type="button">
+                Copy Code
+            </button>
+        </div>
+
+        <pre><code id="generatedCode"></code></pre>
+
+    </div>
+
+    <p id="copyMessage" role="status"></p>
+
+</section>
+
+    
+    </main>
+
+    <footer>
+        <p>MotionLab | Built with HTML, CSS and JavaScript</p>
+    </footer>
+
+</body>
+</html>
